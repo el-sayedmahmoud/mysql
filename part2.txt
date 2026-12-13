@@ -1,0 +1,27 @@
+
+User
+    id PK,
+    email UNIQUE,
+    firstName,
+    lastName,
+    role,
+    password
+
+
+
+Product
+    id PK,
+    name,
+    stock,
+    price,
+    isDeleted,
+    user_id FK REFERENCES User(id)
+
+
+
+
+UserPhone
+    user_id PK, FK REFERENCES User(id),
+    phone PK
+
+
